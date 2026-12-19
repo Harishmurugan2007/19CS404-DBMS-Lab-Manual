@@ -1,7 +1,7 @@
 # Experiment 4: Aggregate Functions, Group By and Having Clause
 
-- NAME: ABISHEIK PRIYAN V
-- REG.NO: 212224230005
+- NAME:HARISH M
+- REG.NO: 212224110021
 
 ## AIM
 To study and implement aggregate functions, GROUP BY, and HAVING clause with suitable examples.
